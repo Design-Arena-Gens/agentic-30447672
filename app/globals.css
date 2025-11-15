@@ -1,0 +1,110 @@
+:root {
+  color-scheme: dark;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top, #0b1623, #02060e 55%, #000 100%);
+  color: #f2f4f8;
+  min-height: 100%;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+  letter-spacing: 0.04em;
+}
+
+p {
+  text-align: center;
+  color: rgba(242, 244, 248, 0.8);
+  max-width: 36rem;
+  margin: 0 auto 2rem;
+  line-height: 1.4;
+}
+
+.card {
+  background: rgba(3, 9, 18, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(12px);
+  width: min(680px, 100%);
+}
+
+.dartboard-wrapper {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.dartboard-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent 60%);
+  border-radius: 50%;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.dartboard-svg {
+  width: clamp(280px, 60vw, 420px);
+  height: auto;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+
+.legend span::before {
+  content: "";
+  display: inline-block;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 0.2rem;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.35);
+}
+
+.legend .black::before {
+  background: #0e1116;
+}
+
+.legend .white::before {
+  background: #e6e4dd;
+}
+
+.legend .red::before {
+  background: #c62828;
+}
+
+.legend .green::before {
+  background: #216b38;
+}
+
+.legend .bull::before {
+  background: radial-gradient(circle, #d23c3c 0%, #b72020 60%, #680707 100%);
+}
